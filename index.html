@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>BUCK</title>
+<meta name="description" content="Before the dollar, there was the buck. In the 1700s America's money was a deerskin. Every date on this page links to its source.">
+<meta name="theme-color" content="#06140F">
+<meta property="og:title" content="BUCK">
+<meta property="og:description" content="Before the dollar, there was the buck. Est. 1748.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="/assets/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="BUCK">
+<meta name="twitter:description" content="Before the dollar, there was the buck. Est. 1748.">
+<meta name="twitter:image" content="/assets/img/og.jpg">
+<link rel="icon" type="image/png" sizes="64x64" href="/assets/img/icon-64.png">
+<link rel="apple-touch-icon" href="/assets/img/icon-180.png">
+<link rel="preload" href="/assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/serif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/buck.css?v=2">
+</head>
+<body class="intro-on">
+
+<!-- intro: no words, just the mint -->
+<div id="intro" aria-hidden="true">
+  <svg class="i-rosette" viewBox="-500 -500 1000 1000" preserveAspectRatio="xMidYMid meet"></svg>
+  <div class="i-coin"><img src="/assets/img/coin.svg" alt=""><span class="i-shine"></span></div>
+  <svg class="i-glint" viewBox="-50 -50 100 100"><path d="M0 -46 C3 -8 8 -3 46 0 C8 3 3 8 0 46 C-3 8 -8 3 -46 0 C-8 -3 -3 -8 0 -46 Z"/></svg>
+</div>
+
+<nav id="nav" aria-label="Sections">
+  <span></span>
+  <div class="links">
+    <a href="#story">Story</a><a href="#proof">Proof</a><a href="#skins">Skins</a><a href="#print">Print</a><a href="#coin">$BUCK</a><a href="#faq">FAQ</a>
+  </div>
+  <span></span>
+</nav>
+
+<main>
+<!-- HERO -->
+<section id="top" class="hero">
+  <canvas id="rain" aria-hidden="true"></canvas>
+  <svg class="h-rosette" viewBox="-500 -500 1000 1000" aria-hidden="true"></svg>
+  <div class="h-grid" aria-hidden="true"></div>
+  <div class="wrap hero-in">
+    <div class="h-copy">
+      <p class="kicker rv">EST. 1748</p>
+      <h1 class="wordmark rv" aria-label="BUCK"><span>B</span><span>U</span><span>C</span><span>K</span></h1>
+      <p class="h-line rv">Before the dollar, <em>there was the buck.</em></p>
+      <p class="h-sub rv">In the 1700s, America's money was a deerskin. The dollar came later. The buck came first.</p>
+      <div class="h-cta rv">
+        <a class="btn primary" href="#proof">See the proof</a>
+        <a class="btn ghost" href="#story">Read the story</a>
+      </div>
+      <div class="ca-slot rv" id="caHero"></div>
+    </div>
+    <div class="h-stage" aria-hidden="true">
+      <div class="orbit o1"></div><div class="orbit o2"></div><div class="orbit o3"></div>
+      <div class="coin3d" id="heroCoin" data-size="360"></div>
+      <div class="c-shadow"></div>
+    </div>
+  </div>
+  <a class="scroll-cue" href="#story" aria-label="Scroll to the story"><span></span></a>
+</section>
+
+<!-- QUOTE MARQUEE -->
+<div class="marquee" aria-label="Quotes from the record">
+  <div class="mq-track">
+    <span><i>“5 Bucks”</i> <b>Conrad Weiser, 1748</b></span>
+    <span><i>“300 Bucks”</i> <b>Conrad Weiser, 1748</b></span>
+    <span><i>“seven bucks and one doe”</i> <b>Fort Laurens, 1779</b></span>
+    <span><i>54,000 deerskins a year</i> <b>Carolina, c.1700</b></span>
+    <span><i>buck skin, “the almighty dollar”</i> <b>Ohio, c.1815</b></span>
+    <span><i>In Buck we trust</i> <b>$BUCK</b></span>
+  </div>
+</div>
+
+<!-- 01 STORY -->
+<section id="story" class="band dark">
+  <div class="wrap">
+    <p class="eyebrow rv">01 — The story</p>
+    <h2 class="rv">The first money in America <em>had antlers.</em></h2>
+    <p class="lead rv">Long before anyone printed a dollar, frontier trade ran on deerskins. A dressed buckskin was the unit people counted in, so prices were quoted in bucks. The skins are gone. The word stayed. Every time you say “ten bucks”, you are quoting 18th-century money.</p>
+
+    <div class="stats rv">
+      <div><b data-count="54000">54,000</b><span>deerskins shipped a year from Carolina, c.1700</span></div>
+      <div><b data-count="1748">1748</b><span>earliest record of a price in “Bucks”</span></div>
+      <div><b data-count="44">44</b><span>years before the US dollar existed</span></div>
+    </div>
+
+    <ol class="timeline" id="timeline">
+      <li class="tl rv"><div class="yr">c.1700</div><div class="tl-body"><h3>54,000 skins a year</h3><p>Carolina ships an average of 54,000 deerskins a year to England. Deerskin is the backbone of the frontier economy.</p><a class="src" href="https://blogs.lib.unc.edu/ncm/2009/09/03/the-buck-started-here/" target="_blank" rel="noopener">UNC Libraries ↗</a></div></li>
+      <li class="tl rv key"><div class="yr">1748</div><div class="tl-body"><h3>Whiskey costs 5 Bucks</h3><p>Conrad Weiser's journal sets the price of every cask of whiskey at “5 Bucks” and records a trader robbed of “300 Bucks”.</p><a class="src" href="https://archive.org/details/earlywesterntrav01thwauoft/page/41/mode/1up?q=%225+Bucks%22" target="_blank" rel="noopener">The 1748 scan ↗</a></div></li>
+      <li class="tl rv"><div class="yr">1753</div><div class="tl-body"><h3>30,000 skins from one colony</h3><p>Over 30,000 deerskins are exported from North Carolina in a single year.</p><a class="src" href="https://blogs.lib.unc.edu/ncm/2009/09/03/the-buck-started-here/" target="_blank" rel="noopener">UNC Libraries ↗</a></div></li>
+      <li class="tl rv"><div class="yr">1779</div><div class="tl-body"><h3>“Seven bucks and one doe”</h3><p>A Continental Army receipt at Fort Laurens promises a man seven bucks and one doe for pork supplied to the garrison.</p><a class="src" href="https://www.wordorigins.org/big-list-entries/buck-dollar" target="_blank" rel="noopener">Wordorigins ↗</a></div></li>
+      <li class="tl rv"><div class="yr">1788</div><div class="tl-body"><h3>A ransom paid in buckskins</h3><p>Captured in what is now Indiana, William Biggs owes 130 buckskins for his ransom, “equal to $260 in silver”.</p><a class="src" href="https://www.wordorigins.org/big-list-entries/buck-dollar" target="_blank" rel="noopener">Wordorigins ↗</a></div></li>
+      <li class="tl rv"><div class="yr">1792</div><div class="tl-body"><h3>The dollar is born</h3><p>The Coinage Act makes the dollar the money of the United States. The buck was already 44 years older.</p><a class="src" href="https://en.wikipedia.org/wiki/Coinage_Act_of_1792" target="_blank" rel="noopener">Coinage Act of 1792 ↗</a></div></li>
+      <li class="tl rv"><div class="yr">c.1815</div><div class="tl-body"><h3>“The almighty dollar”</h3><p>At an Ohio trading post a muskrat skin is a quarter, a doe skin half a dollar, and a buck skin is the dollar itself.</p><a class="src" href="https://www.wordorigins.org/big-list-entries/buck-dollar" target="_blank" rel="noopener">Wordorigins ↗</a></div></li>
+      <li class="tl rv"><div class="yr">1856</div><div class="tl-body"><h3>Bucks in print</h3><p>The Oxford English Dictionary's first printed “bucks” meaning dollars: a California paper reports a man robbed of twenty bucks.</p><a class="src" href="https://www.mentalfloss.com/language/slang/why-we-call-dollar-buck" target="_blank" rel="noopener">Mental Floss ↗</a></div></li>
+      <li class="tl rv now"><div class="yr">Today</div><div class="tl-body"><h3>$BUCK</h3><p>The oldest money in America, as a memecoin.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- 02 PROOF -->
+<section id="proof" class="band paper">
+  <div class="wrap">
+    <p class="eyebrow rv">02 — The proof</p>
+    <h2 class="rv">The evidence is <em>literally right there.</em></h2>
+    <div class="proof-grid">
+      <figure class="doc rv" id="doc">
+        <div class="doc-paper">
+          <img src="/assets/img/weiser-1748-p41.jpg" alt="Page 41 of Weiser's 1748 journal, printed in Early Western Travels, Vol. I (1904). Two lines mention 5 Bucks and 300 Bucks." width="1176" height="1640" id="scan">
+          <span class="hl" style="left:34.4%;top:73.25%;width:12.4%;height:3.2%"></span>
+          <span class="hl" style="left:26.6%;top:90.15%;width:15.3%;height:3.1%"></span>
+          <span class="lens" id="lens" aria-hidden="true"></span>
+        </div>
+        <figcaption>Weiser's Journal, 1748 · <i>Early Western Travels</i>, Vol. I (1904), p. 41 · Internet Archive scan</figcaption>
+      </figure>
+      <div class="proof-side">
+        <blockquote class="rv">“…every cask of Whiskey shall be sold to You for <mark>5 Bucks</mark> in your Town.”<cite>Conrad Weiser, 1748</cite></blockquote>
+        <p class="rv">Conrad Weiser was Pennsylvania's interpreter on the frontier. His 1748 journal was reprinted in 1904 and scanned by the Internet Archive. The same page lists a trader “robbed of the value of 300 Bucks”. The dollar would not exist for another 44 years.</p>
+        <div class="btn-row rv">
+          <a class="btn dark" href="https://archive.org/details/earlywesterntrav01thwauoft/page/41/mode/1up?q=%225+Bucks%22" target="_blank" rel="noopener">Open the scan ↗</a>
+          <a class="btn line" href="https://www.gutenberg.org/cache/epub/73714/pg73714-images.html#:~:text=5%20Bucks" target="_blank" rel="noopener">Read the text ↗</a>
+          <a class="btn line" href="/assets/kit/buck-proof-1748.jpg" download>Proof card ↓</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="sources" id="sources">
+      <a class="s-card rv" href="https://archive.org/details/earlywesterntrav01thwauoft/page/41/mode/1up?q=%225+Bucks%22" target="_blank" rel="noopener"><span class="s-pub">Internet Archive</span><b>Early Western Travels, Vol. I, p. 41</b><span>The scanned 1904 edition of Weiser's 1748 journal, opened on “5 Bucks”.</span><em>Open ↗</em></a>
+      <a class="s-card rv" href="https://www.gutenberg.org/ebooks/73714" target="_blank" rel="noopener"><span class="s-pub">Project Gutenberg</span><b>Journals of Conrad Weiser (1748)</b><span>The full journal as free text.</span><em>Open ↗</em></a>
+      <a class="s-card rv" href="https://blogs.lib.unc.edu/ncm/2009/09/03/the-buck-started-here/" target="_blank" rel="noopener"><span class="s-pub">UNC Libraries</span><b>The buck started here</b><span>The deerskin trade grew so big that a buck became the word for a dollar.</span><em>Open ↗</em></a>
+      <a class="s-card rv" href="https://www.huffingtonpost.co.uk/entry/the-not-so-simple-history-of-why-we-call-dollars-bucks_uk_5c7e9ef6e4b06e0d4c24f092" target="_blank" rel="noopener"><span class="s-pub">HuffPost</span><b>Why we call dollars bucks</b><span>Settlers and Native Americans traded buckskins as currency. Cites the 1748 journal.</span><em>Open ↗</em></a>
+      <a class="s-card rv" href="https://www.wordorigins.org/big-list-entries/buck-dollar" target="_blank" rel="noopener"><span class="s-pub">Wordorigins.org</span><b>buck (dollar)</b><span>Short for buckskin. The 1779 receipt, the 1788 ransom and the Ohio price list.</span><em>Open ↗</em></a>
+      <a class="s-card rv" href="https://www.mentalfloss.com/language/slang/why-we-call-dollar-buck" target="_blank" rel="noopener"><span class="s-pub">Mental Floss</span><b>Why do we call a dollar a buck?</b><span>Buckskin as 18th-century currency, and the first “bucks” in print in 1856.</span><em>Open ↗</em></a>
+    </div>
+  </div>
+</section>
+
+<!-- 03 SKINS -->
+<section id="skins" class="band dark alt">
+  <div class="wrap">
+    <p class="eyebrow rv">03 — The exchange rate</p>
+    <h2 class="rv">What's it worth <em>in skins?</em></h2>
+    <p class="lead rv">Around 1815, an Ohio trading post priced everything in pelts. A buck skin was the dollar. A dressed buckskin weighed about two and a half pounds.</p>
+    <div class="skins-grid">
+      <div class="ledger rv">
+        <div class="lg-head"><span>Frontier price list</span><span>Ohio, c.1815</span></div>
+        <div class="lg-row"><span class="lg-ico" data-pelt="muskrat"></span><b>Muskrat skin</b><i></i><span>¼ dollar</span></div>
+        <div class="lg-row"><span class="lg-ico" data-pelt="raccoon"></span><b>Raccoon skin</b><i></i><span>⅓ dollar</span></div>
+        <div class="lg-row"><span class="lg-ico" data-pelt="doe"></span><b>Doe skin</b><i></i><span>½ dollar</span></div>
+        <div class="lg-row top"><span class="lg-ico" data-pelt="buck"></span><b>Buck skin</b><i></i><span>1 dollar</span></div>
+        <a class="lg-src" href="https://www.wordorigins.org/big-list-entries/buck-dollar" target="_blank" rel="noopener">Source: Wordorigins ↗</a>
+      </div>
+      <div class="conv rv">
+        <label for="usd">Pay in skins</label>
+        <div class="conv-in"><span>$</span><input id="usd" type="number" inputmode="decimal" min="0" step="1" placeholder="Enter a price" aria-label="Price in dollars"></div>
+        <div class="presets">
+          <button type="button" data-v="5">Coffee $5</button><button type="button" data-v="20">Pizza $20</button><button type="button" data-v="120">Sneakers $120</button><button type="button" data-v="1500">Rent $1,500</button>
+        </div>
+        <div class="conv-out" id="convOut">
+          <div><b id="cBucks">0</b><span>buckskins</span></div>
+          <div><b id="cLbs">0</b><span>lb of hide</span></div>
+          <div><b id="cDoe">0</b><span>doe skins</span></div>
+          <div><b id="cRat">0</b><span>muskrat skins</span></div>
+        </div>
+        <div class="pile" id="pile" aria-hidden="true"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 04 PRINT -->
+<section id="print" class="band paper alt">
+  <div class="wrap">
+    <p class="eyebrow rv">04 — Print your buck</p>
+    <h2 class="rv">Put your name on <em>the original money.</em></h2>
+    <div class="print-grid">
+      <div class="note-wrap rv"><canvas id="note" width="1200" height="560" aria-label="Your buck note"></canvas></div>
+      <div class="print-side rv">
+        <label for="bearer">Bearer</label>
+        <input id="bearer" type="text" maxlength="22" placeholder="Your name" autocomplete="off">
+        <div class="btn-row">
+          <button class="btn dark" id="dl" type="button">Download</button>
+          <a class="btn line" id="post" href="#" target="_blank" rel="noopener">Post on X</a>
+          <button class="btn line" id="reroll" type="button">New serial</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 COIN -->
+<section id="coin" class="band dark">
+  <div class="wrap coin-grid">
+    <div class="coin-copy">
+      <p class="eyebrow rv">05 — $BUCK</p>
+      <h2 class="rv">The original money, <em>on-chain.</em></h2>
+      <p class="lead rv">A memecoin for the oldest money in America. No roadmap. No promises. Just the buck.</p>
+      <div class="ca-slot big rv" id="caMain"></div>
+      <div class="kit rv">
+        <p class="kit-h">Media kit</p>
+        <div class="kit-row">
+          <a href="/assets/kit/buck-logo.png" download><img src="/assets/img/coin.svg" alt=""><span>Logo</span></a>
+          <a href="/assets/kit/buck-pfp.png" download><img src="/assets/kit/buck-pfp.png" alt=""><span>PFP</span></a>
+          <a href="/assets/kit/buck-banner.png" download><img src="/assets/kit/buck-banner.png" alt="" class="wide"><span>Banner</span></a>
+          <a href="/assets/kit/buck-proof-1748.jpg" download><img src="/assets/kit/buck-proof-1748.jpg" alt="" class="wide"><span>Proof card</span></a>
+        </div>
+      </div>
+    </div>
+    <div class="coin-stage rv" aria-hidden="true">
+      <div class="coin3d flip" id="coinFlip" data-size="320"></div>
+      <div class="c-shadow"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 06 FAQ -->
+<section id="faq" class="band paper">
+  <div class="wrap narrow">
+    <p class="eyebrow rv">06 — FAQ</p>
+    <h2 class="rv">Questions, <em>answered.</em></h2>
+    <div class="faq">
+      <details class="rv" open><summary>Is the history real?</summary><p>Yes. Every date on this page links to its source, and the 1748 page is a scan you can open on the Internet Archive yourself.</p></details>
+      <details class="rv"><summary>Why is a dollar called a buck?</summary><p>The most widely cited origin is buckskin. Deerskins were a unit of trade on the American frontier in the 1700s, and the word stayed attached to the dollar after the skins were gone.</p></details>
+      <details class="rv"><summary>What is $BUCK?</summary><p>A memecoin about the original American money. It has no utility and makes no promises.</p></details>
+      <details class="rv"><summary>Is this the Buck Labs token or Bucket Protocol's BUCK?</summary><p>No. $BUCK is not affiliated with Buck Labs, the Buck Foundation, Bucket Protocol or any other project named Buck.</p></details>
+      <details class="rv"><summary>Where is the contract address?</summary><p>It will be posted on this page and on the official X account at launch. Any address posted before that is fake.</p></details>
+      <details class="rv"><summary>Is this financial advice?</summary><p>No. Memecoins are risky and can go to zero. Only use money you can afford to lose.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- CLOSER -->
+<section class="closer">
+  <canvas id="rain2" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <h2 class="rv">In Buck <em>we trust.</em></h2>
+    <div class="btn-row center rv"><a class="btn primary" href="#proof">See the proof</a><a class="btn ghost" href="#top">Back to top</a></div>
+    <p class="fine rv">Not affiliated with any company or token named Buck. Memecoin. Not financial advice.</p>
+  </div>
+</section>
+</main>
+
+<div class="sr" aria-live="polite" id="live"></div>
+<script src="/assets/js/config.js?v=1"></script>
+<script src="/assets/js/buck.js?v=2"></script>
+</body>
+</html>
