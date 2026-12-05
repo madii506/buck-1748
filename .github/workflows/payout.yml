@@ -1,10 +1,8 @@
-# The hourly clock for the $BUCK payout engine. It only knocks on the door: the engine itself runs on Vercel and
-# keeps its key there. Set CRON_SECRET in this repo's secrets (Settings > Secrets and variables > Actions) to the same
-# value as CRON_SECRET in Vercel. SITE_URL (a repo variable) overrides the default address.
-name: BUCK hourly payout
+# A manual "run the payout now" button for the $BUCK engine. The hourly clock is Vercel Cron (see vercel.json); this
+# only knocks on the same door. It needs CRON_SECRET in this repo's secrets (Settings > Secrets and variables > Actions)
+# set to the same value as CRON_SECRET in Vercel. The engine itself runs on Vercel and keeps its key there.
+name: BUCK payout (run now)
 on:
-  schedule:
-    - cron: '4 * * * *'
   workflow_dispatch: {}
 jobs:
   pay:
