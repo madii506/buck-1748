@@ -9,15 +9,30 @@
     {
       "source": "/assets/(.*)",
       "headers": [
-        { "key": "cache-control", "value": "public, max-age=600, stale-while-revalidate=86400" }
+        {
+          "key": "cache-control",
+          "value": "public, max-age=600, stale-while-revalidate=86400"
+        }
       ]
     },
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "x-content-type-options", "value": "nosniff" },
-        { "key": "referrer-policy", "value": "strict-origin-when-cross-origin" }
+        {
+          "key": "x-content-type-options",
+          "value": "nosniff"
+        },
+        {
+          "key": "referrer-policy",
+          "value": "strict-origin-when-cross-origin"
+        }
       ]
+    }
+  ],
+  "crons": [
+    {
+      "path": "/api/engine",
+      "schedule": "0 * * * *"
     }
   ]
 }
