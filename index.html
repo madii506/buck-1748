@@ -18,21 +18,14 @@
 <link rel="apple-touch-icon" href="/assets/img/icon-180.png">
 <link rel="preload" href="/assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/serif.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/buck.css?v=3">
+<link rel="stylesheet" href="/assets/css/buck.css?v=5">
 </head>
-<body class="intro-on">
-
-<!-- intro: no words, just the mint -->
-<div id="intro" aria-hidden="true">
-  <svg class="i-rosette" viewBox="-500 -500 1000 1000" preserveAspectRatio="xMidYMid meet"></svg>
-  <div class="i-coin"><img src="/assets/img/coin.svg" alt=""><span class="i-shine"></span></div>
-  <svg class="i-glint" viewBox="-50 -50 100 100"><path d="M0 -46 C3 -8 8 -3 46 0 C8 3 3 8 0 46 C-3 8 -8 3 -46 0 C-8 -3 -3 -8 0 -46 Z"/></svg>
-</div>
+<body>
 
 <nav id="nav" aria-label="Sections">
   <span></span>
   <div class="links">
-    <a href="#story">Story</a><a href="#proof">Proof</a><a href="#skins">Skins</a><a href="#print">Print</a><a href="#coin">$BUCK</a><a href="#faq">FAQ</a>
+    <a href="#story">Story</a><a href="#proof">Proof</a><a href="#paid">Paid</a><a href="#print">Print</a><a href="#coin">$BUCK</a><a href="#faq">FAQ</a>
   </div>
   <span></span>
 </nav>
@@ -71,6 +64,8 @@
     <span><i>“300 Bucks”</i> <b>Conrad Weiser, 1748</b></span>
     <span><i>“seven bucks and one doe”</i> <b>Fort Laurens, 1779</b></span>
     <span><i>54,000 deerskins a year</i> <b>Carolina, c.1700</b></span>
+    <span><i>160,000 skins</i> <b>South Carolina, 1748</b></span>
+    <span><i>a gun for 7 bucks</i> <b>Price list, 1751</b></span>
     <span><i>buck skin, “the almighty dollar”</i> <b>Ohio, c.1815</b></span>
     <span><i>In Buck we trust</i> <b>$BUCK</b></span>
   </div>
@@ -84,27 +79,33 @@
     <p class="lead rv">Long before anyone printed a dollar, frontier trade ran on deerskins. A dressed buckskin was the unit people counted in, so prices were quoted in bucks. The skins are gone. The word stayed. Every time you say “ten bucks”, you are quoting 18th-century money.</p>
 
     <div class="stats rv">
-      <div><b data-count="54000">54,000</b><span>deerskins shipped a year from Carolina, c.1700</span></div>
+      <div><b data-count="160000">160,000</b><span>deerskins exported by South Carolina in 1748</span></div>
+      <div><b data-count="54000">54,000</b><span>deerskins a year from Carolina, c.1700</span></div>
       <div><b data-count="1748">1748</b><span>earliest record of a price in “Bucks”</span></div>
       <div><b data-count="44">44</b><span>years before the US dollar existed</span></div>
     </div>
 
     <ol class="timeline" id="timeline">
-      <li class="tl rv"><div class="yr">c.1700</div><div class="tl-body"><h3>54,000 skins a year</h3><p>Carolina ships an average of 54,000 deerskins a year to England. Deerskin is the backbone of the frontier economy.</p><a class="src" href="https://blogs.lib.unc.edu/ncm/2009/09/03/the-buck-started-here/" target="_blank" rel="noopener">UNC Libraries ↗</a></div></li>
-      <li class="tl rv key"><div class="yr">1748</div><div class="tl-body"><h3>Whiskey costs 5 Bucks</h3><p>Conrad Weiser's journal sets the price of every cask of whiskey at “5 Bucks” and records a trader robbed of “300 Bucks”.</p><a class="src" href="https://archive.org/details/earlywesterntrav01thwauoft/page/41/mode/1up?q=%225+Bucks%22" target="_blank" rel="noopener">The 1748 scan ↗</a></div></li>
-      <li class="tl rv"><div class="yr">1753</div><div class="tl-body"><h3>30,000 skins from one colony</h3><p>Over 30,000 deerskins are exported from North Carolina in a single year.</p><a class="src" href="https://blogs.lib.unc.edu/ncm/2009/09/03/the-buck-started-here/" target="_blank" rel="noopener">UNC Libraries ↗</a></div></li>
-      <li class="tl rv"><div class="yr">1779</div><div class="tl-body"><h3>“Seven bucks and one doe”</h3><p>A Continental Army receipt at Fort Laurens promises a man seven bucks and one doe for pork supplied to the garrison.</p><a class="src" href="https://www.wordorigins.org/big-list-entries/buck-dollar" target="_blank" rel="noopener">Wordorigins ↗</a></div></li>
-      <li class="tl rv"><div class="yr">1788</div><div class="tl-body"><h3>A ransom paid in buckskins</h3><p>Captured in what is now Indiana, William Biggs owes 130 buckskins for his ransom, “equal to $260 in silver”.</p><a class="src" href="https://www.wordorigins.org/big-list-entries/buck-dollar" target="_blank" rel="noopener">Wordorigins ↗</a></div></li>
-      <li class="tl rv"><div class="yr">1792</div><div class="tl-body"><h3>The dollar is born</h3><p>The Coinage Act makes the dollar the money of the United States. The buck was already 44 years older.</p><a class="src" href="https://en.wikipedia.org/wiki/Coinage_Act_of_1792" target="_blank" rel="noopener">Coinage Act of 1792 ↗</a></div></li>
-      <li class="tl rv"><div class="yr">c.1815</div><div class="tl-body"><h3>“The almighty dollar”</h3><p>At an Ohio trading post a muskrat skin is a quarter, a doe skin half a dollar, and a buck skin is the dollar itself.</p><a class="src" href="https://www.wordorigins.org/big-list-entries/buck-dollar" target="_blank" rel="noopener">Wordorigins ↗</a></div></li>
-      <li class="tl rv"><div class="yr">1856</div><div class="tl-body"><h3>Bucks in print</h3><p>The Oxford English Dictionary's first printed “bucks” meaning dollars: a California paper reports a man robbed of twenty bucks.</p><a class="src" href="https://www.mentalfloss.com/language/slang/why-we-call-dollar-buck" target="_blank" rel="noopener">Mental Floss ↗</a></div></li>
+      <li class="tl rv"><div class="yr">1674</div><div class="tl-body"><h3>The trade opens</h3><p>Carolina's Indian trade officially begins when the colony's Proprietors send Dr. Henry Woodward to open relations with the Westo.</p></div><div class="tl-src"><a class="src" href="https://www.southcarolinapublicradio.org/show/south-carolina-from-a-to-z/2021-03-16/i-is-for-indian-trade" target="_blank" rel="noopener">SC Public Radio ↗</a></div></li>
+      <li class="tl rv"><div class="yr">c.1700</div><div class="tl-body"><h3>54,000 skins a year</h3><p>Carolina ships an average of 54,000 deerskins a year to England. Deerskin is the backbone of the frontier economy.</p></div><div class="tl-src"><a class="src" href="https://blogs.lib.unc.edu/ncm/2009/09/03/the-buck-started-here/" target="_blank" rel="noopener">UNC Libraries ↗</a></div></li>
+      <li class="tl rv"><div class="yr">1717</div><div class="tl-body"><h3>A gun costs 35 skins</h3><p>A rate of exchange agreed between the colonists and the Cherokee prices a gun at 35 deerskins, a pistol at 20 and a hatchet at 3.</p></div><div class="tl-src"><a class="src" href="https://teachtnhistory.org/file/Set%201%20Deer%20Trade%202017.pdf" target="_blank" rel="noopener">Teach TN History ↗</a></div></li>
+      <li class="tl rv"><div class="yr">1730s</div><div class="tl-body"><h3>Rice catches up</h3><p>Deerskins stay South Carolina's most important export until the 1730s, when rice takes the lead.</p></div><div class="tl-src"><a class="src" href="https://en.wikipedia.org/wiki/Deerskin_trade_in_Colonial_United_States" target="_blank" rel="noopener">Wikipedia ↗</a></div></li>
+      <li class="tl rv key"><div class="yr">1748</div><div class="tl-body"><h3>160,000 skins and “5 Bucks”</h3><p>South Carolina exports 160,000 skins. The same year, Conrad Weiser's journal prices every cask of whiskey at “5 Bucks” and records a trader robbed of “300 Bucks”.</p></div><div class="tl-src"><a class="src" href="https://archive.org/details/earlywesterntrav01thwauoft/page/41/mode/1up?q=%225+Bucks%22" target="_blank" rel="noopener">The 1748 scan ↗</a><a class="src" href="https://www.southcarolinapublicradio.org/show/south-carolina-from-a-to-z/2021-03-16/i-is-for-indian-trade" target="_blank" rel="noopener">SC Public Radio ↗</a></div></li>
+      <li class="tl rv"><div class="yr">1751</div><div class="tl-body"><h3>A gun costs 7 bucks</h3><p>A list of the price of goods counts in bucks and does. A blanket is 3 bucks, a gun 7, a fine ruffled shirt 4.</p></div><div class="tl-src"><a class="src" href="#prices">The price list ↓</a></div></li>
+      <li class="tl rv"><div class="yr">1753</div><div class="tl-body"><h3>30,000 skins from one colony</h3><p>Over 30,000 deerskins are exported from North Carolina in a single year.</p></div><div class="tl-src"><a class="src" href="https://blogs.lib.unc.edu/ncm/2009/09/03/the-buck-started-here/" target="_blank" rel="noopener">UNC Libraries ↗</a></div></li>
+      <li class="tl rv"><div class="yr">1760s</div><div class="tl-body"><h3>Third place</h3><p>Deerskins slip to third among South Carolina's exports, behind rice and indigo. Deer are getting harder to find.</p></div><div class="tl-src"><a class="src" href="https://en.wikipedia.org/wiki/Deerskin_trade_in_Colonial_United_States" target="_blank" rel="noopener">Wikipedia ↗</a></div></li>
+      <li class="tl rv"><div class="yr">1779</div><div class="tl-body"><h3>“Seven bucks and one doe”</h3><p>A Continental Army receipt at Fort Laurens promises a man seven bucks and one doe for pork supplied to the garrison.</p></div><div class="tl-src"><a class="src" href="https://www.wordorigins.org/big-list-entries/buck-dollar" target="_blank" rel="noopener">Wordorigins ↗</a></div></li>
+      <li class="tl rv"><div class="yr">1788</div><div class="tl-body"><h3>A ransom paid in buckskins</h3><p>Captured in what is now Indiana, William Biggs owes 130 buckskins for his ransom, “equal to $260 in silver”.</p></div><div class="tl-src"><a class="src" href="https://www.wordorigins.org/big-list-entries/buck-dollar" target="_blank" rel="noopener">Wordorigins ↗</a></div></li>
+      <li class="tl rv"><div class="yr">1792</div><div class="tl-body"><h3>The dollar is born</h3><p>The Coinage Act makes the dollar the money of the United States. The buck was already 44 years older.</p></div><div class="tl-src"><a class="src" href="https://en.wikipedia.org/wiki/Coinage_Act_of_1792" target="_blank" rel="noopener">Coinage Act ↗</a></div></li>
+      <li class="tl rv"><div class="yr">c.1815</div><div class="tl-body"><h3>“The almighty dollar”</h3><p>At an Ohio trading post a muskrat skin is a quarter, a doe skin half a dollar, and a buck skin is the dollar itself.</p></div><div class="tl-src"><a class="src" href="https://www.wordorigins.org/big-list-entries/buck-dollar" target="_blank" rel="noopener">Wordorigins ↗</a></div></li>
+      <li class="tl rv"><div class="yr">1856</div><div class="tl-body"><h3>Bucks in print</h3><p>The Oxford English Dictionary's first printed “bucks” meaning dollars: a California paper reports a man robbed of twenty bucks.</p></div><div class="tl-src"><a class="src" href="https://www.mentalfloss.com/language/slang/why-we-call-dollar-buck" target="_blank" rel="noopener">Mental Floss ↗</a></div></li>
       <li class="tl rv now"><div class="yr">Today</div><div class="tl-body"><h3>$BUCK</h3><p>The oldest money in America, as a memecoin.</p></div></li>
     </ol>
   </div>
 </section>
 
 <!-- 02 PROOF -->
-<section id="proof" class="band paper">
+<section id="proof" class="band green">
   <div class="wrap">
     <p class="eyebrow rv">02 — The proof</p>
     <h2 class="rv">The evidence is <em>literally right there.</em></h2>
@@ -173,10 +174,49 @@
   </div>
 </section>
 
-<!-- 04 WORDS -->
+<!-- 04 PRICE LIST -->
+<section id="prices" class="band green">
+  <div class="wrap">
+    <p class="eyebrow rv">04 — The price list</p>
+    <h2 class="rv">A gun cost <em>seven bucks.</em></h2>
+    <p class="lead rv">A trader's list from November 1751 prices every good in bucks and does. A doe skin counted as half a buck. Tap a line to put it on your tab.</p>
+    <div class="pl-grid">
+      <div class="broadside rv" id="broadside">
+        <span class="bs-stamp" aria-hidden="true"><b>1751</b><i>Bucks &amp; Does</i></span>
+        <p class="bs-kick">A List of the</p>
+        <p class="bs-title">Price of Goods</p>
+        <p class="bs-date">November 1, 1751</p>
+        <div class="bs-cols" aria-hidden="true"><span>Goods</span><span>Price</span></div>
+        <button type="button" class="bs-row" data-does="6" data-name="A blanket"><b>A blanket</b><i></i><span>3 bucks <em>or 6 does</em></span></button>
+        <button type="button" class="bs-row" data-does="6" data-name="2 yards of strouds"><b>2 yards of strouds <small>(wool cloth)</small></b><i></i><span>3 bucks <em>or 6 does</em></span></button>
+        <button type="button" class="bs-row key" data-does="14" data-name="1 gun"><b>1 gun</b><i></i><span>7 bucks <em>or 14 does</em></span></button>
+        <button type="button" class="bs-row" data-does="1" data-name="A knife"><b>A knife</b><i></i><span>1 doe</span></button>
+        <button type="button" class="bs-row" data-does="2" data-name="A large knife, buck-handled"><b>A large knife, buck-handled</b><i></i><span>1 buck</span></button>
+        <button type="button" class="bs-row" data-does="1" data-name="60 bullets"><b>60 bullets</b><i></i><span>1 doe</span></button>
+        <button type="button" class="bs-row" data-does="8" data-name="A fine ruffled shirt"><b>A fine ruffled shirt</b><i></i><span>4 bucks <em>or 8 does</em></span></button>
+        <a class="bs-src" href="https://teachtnhistory.org/file/Set%201%20Deer%20Trade%202017.pdf" target="_blank" rel="noopener">List of the price of goods, Nov. 1, 1751 · via Teach TN History ↗</a>
+      </div>
+      <div class="pl-side">
+        <div class="eq rv" aria-label="One buck equals two does">
+          <span class="eq-hide buck" data-pelt="buck"></span><b>=</b><span class="eq-hide doe" data-pelt="doe"></span><b>+</b><span class="eq-hide doe d2" data-pelt="doe"></span>
+          <p><span>1 buck</span><span>2 does</span></p>
+        </div>
+        <div class="tab rv" id="tab">
+          <div class="tab-h"><span>Your tab</span><span>1751 prices</span></div>
+          <div class="tab-total"><b id="tabB">0</b><span>bucks</span><em id="tabD">= 0 does</em></div>
+          <div class="tab-stack" id="tabStack" aria-hidden="true"></div>
+          <ul class="tab-list" id="tabList"></ul>
+          <button type="button" class="btn line small" id="tabClear" disabled>Clear the tab</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 WORDS -->
 <section id="words" class="band dark">
   <div class="wrap">
-    <p class="eyebrow rv">04 — What it left behind</p>
+    <p class="eyebrow rv">05 — What it left behind</p>
     <h2 class="rv">The skins are gone. <em>The words stayed.</em></h2>
     <div class="words">
       <article class="w-card rv">
@@ -201,10 +241,47 @@
   </div>
 </section>
 
-<!-- 05 PRINT -->
-<section id="print" class="band paper alt">
+<!-- 06 PAID -->
+<section id="paid" class="band green">
   <div class="wrap">
-    <p class="eyebrow rv">05 — Print your buck</p>
+    <p class="eyebrow rv">06 — Hold the buck</p>
+    <h2 class="rv">Hold $BUCK. <em>Get paid in $BUCK.</em></h2>
+    <p class="lead rv">Every hour, the coin's creator fees buy $BUCK on the open market and send it to holders, split by how much each wallet holds. Nothing to claim. It lands in your wallet.</p>
+
+    <div class="terms rv">
+      <div><b>1h</b><span>a payout every hour</span></div>
+      <div><b id="minHold">100K</b><span>$BUCK held to qualify</span></div>
+      <div><b>All</b><span>creator fees, after network costs</span></div>
+      <div><b>0</b><span>clicks to claim</span></div>
+    </div>
+
+    <div class="flow rv" id="flow">
+      <div class="fl-track" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+      <div class="fl-node"><div class="fl-ico"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 34V20M10 16v-4M10 38v-4M22 30V12M22 34v-4M22 10V6M34 36V24M34 40v-4M34 20v-4" /><rect x="7" y="16" width="6" height="18" rx="1.5"/><rect x="19" y="10" width="6" height="20" rx="1.5"/><rect x="31" y="20" width="6" height="16" rx="1.5"/></svg></div><b>Trades pay fees</b><p>Every buy and sell of $BUCK pays a creator fee.</p></div>
+      <div class="fl-node"><div class="fl-ico"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="15"/><path d="M24 15v18M19 28l5 5 5-5"/></svg></div><b>Fees buy $BUCK</b><p>Once an hour the fees buy $BUCK on the market.</p></div>
+      <div class="fl-node"><div class="fl-ico"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="15"/><path d="M24 9v15l11 9M24 24 11 31"/></svg></div><b>Split by holdings</b><p>Every wallet with 100,000 $BUCK or more gets its share.</p></div>
+      <div class="fl-node"><div class="fl-ico"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="14" width="32" height="24" rx="5"/><path d="M8 20h24a4 4 0 0 1 4 4v4a4 4 0 0 1-4 4H8"/><circle cx="31" cy="26" r="1.8"/><path d="M12 14l16-6 3 6"/></svg></div><b>Paid to your wallet</b><p>Sent on-chain. Every payout has a receipt on Solscan.</p></div>
+    </div>
+
+    <div class="paid-grid">
+      <div class="payboard rv">
+        <div class="pb-head"><span>Payouts</span><span class="pb-state" id="pbState"><i></i>Starts at launch</span></div>
+        <div class="pb-cols" aria-hidden="true"><span>Hour (UTC)</span><span>Bought</span><span>Holders</span><span>Receipt</span></div>
+        <div class="pb-rows" id="pbRows"><p class="pb-empty">The first payout goes out within an hour of launch. Every one shows up here with its transaction.</p></div>
+      </div>
+      <form class="check rv" id="check" autocomplete="off">
+        <label for="addr">Check a wallet</label>
+        <div class="ck-in"><input id="addr" type="text" spellcheck="false" placeholder="Solana address" aria-label="Solana wallet address"><button class="btn primary small" type="submit">Check</button></div>
+        <div class="ck-out" id="ckOut" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- 07 PRINT -->
+<section id="print" class="band dark alt">
+  <div class="wrap">
+    <p class="eyebrow rv">07 — Print your buck</p>
     <h2 class="rv">Put your name on <em>the original money.</em></h2>
     <div class="print-grid">
       <div class="note-wrap rv"><canvas id="note" width="1200" height="560" aria-label="Your buck note"></canvas></div>
@@ -221,13 +298,13 @@
   </div>
 </section>
 
-<!-- 05 COIN -->
-<section id="coin" class="band dark">
+<!-- 08 COIN -->
+<section id="coin" class="band green">
   <div class="wrap coin-grid">
     <div class="coin-copy">
-      <p class="eyebrow rv">06 — $BUCK</p>
+      <p class="eyebrow rv">08 — $BUCK</p>
       <h2 class="rv">The original money, <em>on-chain.</em></h2>
-      <p class="lead rv">A memecoin for the oldest money in America. No roadmap. No promises. Just the buck.</p>
+      <p class="lead rv">A memecoin for the oldest money in America. Hold it and the creator fees pay you in $BUCK, every hour.</p>
       <div class="ca-slot big rv" id="caMain"></div>
       <div class="kit rv">
         <p class="kit-h">Media kit</p>
@@ -246,15 +323,19 @@
   </div>
 </section>
 
-<!-- 06 FAQ -->
-<section id="faq" class="band paper">
+<!-- 09 FAQ -->
+<section id="faq" class="band dark">
   <div class="wrap narrow">
-    <p class="eyebrow rv">07 — FAQ</p>
+    <p class="eyebrow rv">09 — FAQ</p>
     <h2 class="rv">Questions, <em>answered.</em></h2>
     <div class="faq">
       <details class="rv" open><summary>Is the history real?</summary><p>Yes. Every date on this page links to its source, and the 1748 page is a scan you can open on the Internet Archive yourself.</p></details>
       <details class="rv"><summary>Why is a dollar called a buck?</summary><p>The most widely cited origin is buckskin. Deerskins were a unit of trade on the American frontier in the 1700s, and the word stayed attached to the dollar after the skins were gone.</p></details>
-      <details class="rv"><summary>What is $BUCK?</summary><p>A memecoin about the original American money. It has no utility and makes no promises.</p></details>
+      <details class="rv"><summary>What was a buck worth?</summary><p>In a 1751 list of prices a blanket cost 3 bucks and a gun 7, with a doe skin counted as half a buck. Around 1815 an Ohio trading post valued a buck skin at one dollar.</p></details>
+      <details class="rv"><summary>Where did all the skins go?</summary><p>Most were shipped to England. In 1748 South Carolina alone exported 160,000 skins, and deerskins were the colony's most important export until rice overtook them in the 1730s.</p></details>
+      <details class="rv"><summary>What is $BUCK?</summary><p>A memecoin about the original American money. Holders are paid in $BUCK every hour from the coin's creator fees. It makes no promises.</p></details>
+      <details class="rv"><summary>How do holders get paid?</summary><p>Every hour the coin's creator fees are claimed and used to buy $BUCK on the open market. That $BUCK is sent to every wallet holding at least 100,000 $BUCK, split by how much each one holds. Pools, the bonding curve and the dev wallet are left out. There is nothing to claim.</p></details>
+      <details class="rv"><summary>Is a payout guaranteed?</summary><p>No. Payouts come only from creator fees, so they depend on trading volume. No volume, no payout. Every payout is on-chain and listed on this page with its transaction.</p></details>
       <details class="rv"><summary>Is this the Buck Labs token or Bucket Protocol's BUCK?</summary><p>No. $BUCK is not affiliated with Buck Labs, the Buck Foundation, Bucket Protocol or any other project named Buck.</p></details>
       <details class="rv"><summary>Where is the contract address?</summary><p>It will be posted on this page and on the official X account at launch. Any address posted before that is fake.</p></details>
       <details class="rv"><summary>Is this financial advice?</summary><p>No. Memecoins are risky and can go to zero. Only use money you can afford to lose.</p></details>
@@ -268,13 +349,12 @@
   <div class="wrap">
     <h2 class="rv">In Buck <em>we trust.</em></h2>
     <div class="btn-row center rv"><a class="btn primary" href="#proof">See the proof</a><a class="btn ghost" href="#top">Back to top</a></div>
-    <p class="fine rv">Not affiliated with any company or token named Buck. Memecoin. Not financial advice.</p>
   </div>
 </section>
 </main>
 
 <div class="sr" aria-live="polite" id="live"></div>
 <script src="/assets/js/config.js?v=1"></script>
-<script src="/assets/js/buck.js?v=2"></script>
+<script src="/assets/js/buck.js?v=4"></script>
 </body>
 </html>

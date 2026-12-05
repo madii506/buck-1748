@@ -1,0 +1,12 @@
+{
+  "name": "buck-1748",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "22.x"
+  },
+  "dependencies": {
+    "@pump-fun/pump-sdk": "4.3.1",
+    "@solana/web3.js": "1.98.4"
+  }
+}
