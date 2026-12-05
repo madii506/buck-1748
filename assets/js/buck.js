@@ -260,15 +260,115 @@
     redraw();
   }
 
-  /* ---------- contract address (only once set in config.js) ---------- */
-  if (CFG.ca) {
-    const ca = CFG.ca.trim();
+  /* ---------- contract address (config.js, or the server's BUCK_CA once set) ---------- */
+  let caShown = false;
+  function showCA(raw) {
+    const ca = String(raw || '').trim(); if (caShown || !/^[1-9A-HJ-NP-Za-km-z]{32,44}$/.test(ca)) return; caShown = true;
     const buy = CFG.buy || `https://pump.fun/coin/${ca}`, chart = CFG.chart || `https://dexscreener.com/solana/${ca}`;
     const pill = `<div class="ca"><code>${ca}</code><button type="button" class="cp">Copy</button></div>
       <div class="ca-links"><a class="btn primary" href="${buy}" target="_blank" rel="noopener">Buy</a><a class="btn ghost" href="${chart}" target="_blank" rel="noopener">Chart</a>${CFG.x ? `<a class="btn ghost" href="${CFG.x}" target="_blank" rel="noopener">X</a>` : ''}</div>`;
     ['#caHero', '#caMain'].forEach(s => { const el = $(s); if (el) el.innerHTML = pill; });
     $$('.cp').forEach(b => b.addEventListener('click', () => { navigator.clipboard.writeText(ca).then(() => { b.textContent = 'Copied'; $('#live').textContent = 'Contract address copied'; setTimeout(() => b.textContent = 'Copy', 1600); }); }));
-  } else {
-    const el = $('#caMain'); if (el) el.innerHTML = '<p class="ca-wait">The contract address is posted here and on X at launch. Anything else is fake.</p>';
   }
+  if (CFG.ca) showCA(CFG.ca);
+  else { const el = $('#caMain'); if (el) el.innerHTML = '<p class="ca-wait">The contract address is posted here and on X at launch. Anything else is fake.</p>'; }
+
+  /* ---------- hero rosette draws itself ---------- */
+  $$('.h-rosette path').forEach(p => p.style.setProperty('--len', Math.ceil(p.getTotalLength())));
+
+  /* ---------- 06 holders get paid: live board + wallet check ---------- */
+  const fmtK = n => n >= 1e6 ? (n / 1e6).toFixed(n % 1e6 ? 1 : 0) + 'M' : n >= 1e3 ? (n / 1e3).toFixed(n % 1e3 ? 1 : 0) + 'K' : String(n);
+  const fmtN = (n, dp = 0) => Number(n || 0).toLocaleString('en-US', { maximumFractionDigits: dp });
+  const pbRows = $('#pbRows'), pbState = $('#pbState');
+  let ST = null;
+  async function payStatus() {
+    try {
+      const r = await fetch('/api/engine', { cache: 'no-store' }); if (!r.ok) throw 0;
+      const j = await r.json(); if (!j.ok) throw 0; ST = j;
+      if (j.ca) showCA(j.ca);
+      if (j.minHold) { $('#minHold').textContent = fmtK(j.minHold); $$('.fl-node p').forEach(p => p.textContent = p.textContent.replace(/[\d,.]+K? \$BUCK or more/, fmtN(j.minHold) + ' $BUCK or more')); }
+      const on = !!(j.live && j.ca);
+      pbState.classList.toggle('on', on); pbState.lastChild.textContent = on ? 'Live · every hour' : j.ca ? 'Starting soon' : 'Starts at launch';
+      if (j.runs && j.runs.length) {
+        pbRows.innerHTML = j.runs.slice(0, 12).map(x => {
+          const sig = (x.sigs || []).find(Boolean);
+          return `<div class="pb-row"><span>${x.hour.replace('T', ' ').slice(5, 16)}</span><span>${fmtN(x.bought)} <span class="dim">$BUCK</span></span><span>${fmtN(x.holders)}</span><span>${sig ? `<a href="https://solscan.io/tx/${sig}" target="_blank" rel="noopener">Solscan ↗</a>` : '<span class="dim">—</span>'}</span></div>`;
+        }).join('');
+      }
+    } catch (e) { /* static preview: the board keeps its starting state */ }
+  }
+  payStatus(); setInterval(() => { if (!document.hidden) payStatus(); }, 60000);
+  const ck = $('#check');
+  if (ck) ck.addEventListener('submit', async ev => {
+    ev.preventDefault();
+    const a = $('#addr').value.trim(), out = $('#ckOut');
+    if (!/^[1-9A-HJ-NP-Za-km-z]{32,44}$/.test(a)) { out.innerHTML = 'That is not a Solana address.'; return; }
+    out.textContent = 'Checking…';
+    try {
+      const r = await fetch('/api/engine?op=wallet&addr=' + encodeURIComponent(a), { cache: 'no-store' }), j = await r.json();
+      if (!j.ok) { out.textContent = j.error || 'Could not read that wallet right now.'; return; }
+      if (!j.ca) { out.innerHTML = 'Payouts start at launch. Come back once <b>$BUCK</b> is live.'; return; }
+      const min = j.minHold || 0;
+      out.innerHTML = `<span class="big">${fmtN(j.balance, 2)} $BUCK</span>` + (j.balance > 0 ? `${fmtN(j.pct, 4)}% of the supply. ` : '') +
+        (j.engine ? 'This is the payout wallet, so it is left out.' : j.eligible ? `<span class="yes">Eligible.</span> Paid every hour by how much you hold.` : `Hold at least <b>${fmtN(min)}</b> $BUCK to get paid.`);
+    } catch (e) { out.textContent = 'Could not read that wallet right now. Try again in a minute.'; }
+  });
+
+  /* ---------- marquee: seamless loop ---------- */
+  const mq = $('.mq-track');
+  if (mq) mq.insertAdjacentHTML('beforeend', mq.innerHTML.replace(/<span>/g, '<span aria-hidden="true">'));
+
+  /* ---------- scroll progress on the nav hairline ---------- */
+  const prog = document.createElement('span'); prog.className = 'prog'; nav.appendChild(prog);
+  const setProg = () => { const max = document.documentElement.scrollHeight - innerHeight; prog.style.setProperty('--sp', max > 0 ? Math.min(1, scrollY / max).toFixed(4) : 0); };
+  addEventListener('scroll', setProg, { passive: true }); addEventListener('resize', setProg); setProg();
+
+  /* ---------- headlines rise word by word ---------- */
+  if (!RM) $$('h2.rv').forEach(h => {
+    let wi = 0;
+    const walk = node => [...node.childNodes].forEach(n => {
+      if (n.nodeType === 3) {
+        const frag = document.createDocumentFragment();
+        n.textContent.split(/(\s+)/).forEach(p => {
+          if (!p) return;
+          if (/^\s+$/.test(p)) { frag.appendChild(document.createTextNode(p)); return; }
+          const w = document.createElement('span'), i = document.createElement('span');
+          w.className = 'w'; i.textContent = p; i.style.setProperty('--wi', wi++); w.appendChild(i); frag.appendChild(w);
+        });
+        n.replaceWith(frag);
+      } else if (n.nodeType === 1) walk(n);
+    });
+    walk(h); h.classList.add('split');
+  });
+
+  /* ---------- 04 price list + tab ---------- */
+  $$('.eq-hide').forEach(el => el.innerHTML = hide(PELT[el.dataset.pelt]));
+  const tab = new Map(), tabB = $('#tabB'), tabD = $('#tabD'), stack = $('#tabStack'), list = $('#tabList'), clear = $('#tabClear');
+  let shown = 0;
+  const half = d => { const w = Math.floor(d / 2), h = d % 2; return (w || !h ? String(w) : '') + (h ? '½' : ''); };
+  function renderTab(bump) {
+    let does = 0; tab.forEach(v => does += v.d * v.n);
+    const whole = Math.floor(does / 2), cap = Math.min(whole, 48);
+    tabB.textContent = half(does);
+    tabD.textContent = `= ${does.toLocaleString('en-US')} ${does === 1 ? 'doe' : 'does'}`;
+    let h = '';
+    for (let j = 0; j < cap; j++) h += hide(PELT.buck).replace('<svg', `<svg class="${j < shown ? 'old' : ''}" style="--j:${Math.max(0, j - shown)}"`);
+    if (does % 2) h += hide(PELT.doe).replace('<svg', '<svg class="half"');
+    if (whole > cap) h += `<span class="more">+${(whole - cap).toLocaleString('en-US')}</span>`;
+    stack.innerHTML = h; shown = cap;
+    list.innerHTML = [...tab].map(([name, v]) => `<li><span><b>${v.n}×</b> ${name}</span><span>${half(v.d * v.n)} ${v.d * v.n <= 2 ? 'buck' : 'bucks'}</span></li>`).join('');
+    clear.disabled = !tab.size;
+    if (bump) { tabB.classList.remove('bump'); void tabB.offsetWidth; tabB.classList.add('bump'); }
+    $('#live').textContent = `Your tab: ${half(does)} bucks`;
+  }
+  $$('.bs-row').forEach((r, k) => {
+    r.style.setProperty('--k', k);
+    r.addEventListener('click', () => {
+      const name = r.dataset.name, d = +r.dataset.does, cur = tab.get(name) || { d, n: 0 };
+      cur.n++; tab.set(name, cur);
+      r.classList.remove('hit'); void r.offsetWidth; r.classList.add('hit');
+      renderTab(true);
+    });
+  });
+  if (clear) clear.addEventListener('click', () => { tab.clear(); shown = 0; renderTab(false); });
 })();
